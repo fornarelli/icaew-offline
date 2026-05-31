@@ -1,0 +1,24 @@
+# Python venv
+.venv/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Downloads (videos are large, keep them out of git)
+downloads/
+
+# Virtual environment (pipenv/poetry)
+.env
+venv/
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
